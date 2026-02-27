@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Científica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculadora">
+        <div class="display">
+            <div id="expressao"></div>
+            <div id="resultado">0</div>
+        </div>
+
+        <div class="botoes">
+            <!-- Linha 1 -->
+            <button class="btn-cientifico" onclick="inserir('sin(')">sin</button>
+            <button class="btn-cientifico" onclick="inserir('cos(')">cos</button>
+            <button class="btn-cientifico" onclick="inserir('tan(')">tan</button>
+            <button class="btn-cientifico" onclick="inserir('π')">π</button>
+            <button class="btn-limpar" onclick="limpar()">C</button>
+            
+            <!-- Linha 2 -->
+            <button class="btn-cientifico" onclick="inserir('√(')">√</button>
+            <button class="btn-cientifico" onclick="fatorial()">x!</button>
+            <button class="btn-cientifico" onclick="inserir('^')">x^y</button>
+            <button class="btn-cientifico" onclick="inserir('e')">e</button>
+            <button class="btn-limpar" onclick="apagar()">⌫</button>
+            
+            <!-- Linha 3 -->
+            <button onclick="inserir('7')">7</button>
+            <button onclick="inserir('8')">8</button>
+            <button onclick="inserir('9')">9</button>
+            <button class="btn-operador" onclick="inserir('/')">÷</button>
+            <button class="btn-operador" onclick="inserir('%')">%</button>
+            
+            <!-- Linha 4 -->
+            <button onclick="inserir('4')">4</button>
+            <button onclick="inserir('5')">5</button>
+            <button onclick="inserir('6')">6</button>
+            <button class="btn-operador" onclick="inserir('*')">×</button>
+            <button class="btn-operador" onclick="inserir('(')">(</button>
+            
+            <!-- Linha 5 -->
+            <button onclick="inserir('1')">1</button>
+            <button onclick="inserir('2')">2</button>
+            <button onclick="inserir('3')">3</button>
+            <button class="btn-operador" onclick="inserir('-')">−</button>
+            <button class="btn-operador" onclick="inserir(')')">)</button>
+            
+            <!-- Linha 6 -->
+            <button class="btn-zero" onclick="inserir('0')">0</button>
+            <button onclick="inserir('.')">.</button>
+            <button class="btn-igual" onclick="calcular()">=</button>
+            <button class="btn-operador" onclick="inserir('+')">+</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
